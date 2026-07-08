@@ -2,24 +2,21 @@
 Changelog for package clearpath_config_live
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-1.2.1 (2026-06-25)
-------------------
-* [Humble] Changed to rostooling/setup-ros-docker:ubuntu-noble-latest for CI image. (`#28 <https://github.com/clearpathrobotics/clearpath_desktop/issues/28>`_)
-  Co-authored-by: Tony Baltovski <tbaltovski@clearpathrobotics.com>
-* Contributors: mergify[bot]
-
-1.2.0 (2025-03-14)
+2.9.1 (2026-07-08)
 ------------------
 
-1.0.0 (2024-11-25)
+2.9.0 (2026-06-25)
 ------------------
-* Added minimum version.
-* Contributors: Tony Baltovski
+* Update cmake version to 3.20 (`#24 <https://github.com/clearpathrobotics/clearpath_desktop/issues/24>`_)
+* Contributors: luis-camero
 
-0.3.0 (2024-09-19)
+2.7.0 (2025-08-25)
 ------------------
-* Watch file directly instead of directory
-* Contributors: Luis Camero
+
+2.0.0 (2025-01-30)
+------------------
+* Apply linting fixes
+* Contributors: Chris Iverach-Brereton
 
 0.1.2 (2023-10-13)
 ------------------
@@ -34,6 +31,11 @@ Changelog for package clearpath_config_live
 
 0.1.0 (2023-08-25)
 ------------------
+
+0.3.0 (2024-09-19)
+------------------
+* Watch file directly instead of directory
+* Contributors: Luis Camero
 
 0.0.2 (2023-07-06)
 ------------------
